@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>First Notes</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="navbar">
+        <h1 id="title">First Notes</h1>
+      </div>
+      <div class="notes-container">
+        <div class="actions">
+          <div class="search">
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Please enter here.."
+            />
+            <button id="searchBtn" title="Search">Search</button>
+          </div>
+          <div class="addnew">
+            <button id="addBtn" title="Search">+ Add New</button>
+          </div>
+        </div>
+        <div class="modal-overlay hidden">
+          <div class="edit-modal">
+            <div class="modal-header">
+              <h2 class="modal-title">New Note</h2>
+              <button id="closemodal">X</button>
+            </div>
+            <div class="modal-main">
+              <input type="text" id="noteTitle" placeholder="Title here..." !important/>
+              <textarea
+                id="noteBody"
+                placeholder="Write your note..."
+              ></textarea>
+            </div>
+            <button id="saveBtn">Save Note</button>
+          </div>
+        </div>
+        <div class="notes-list">
+          <!-- <div class="notes">
+            <span class="note-title">Title</span>
+            <span class="note-body">This is the body</span>
+
+            <div class="note-handler">
+              <button>edit</button>
+              <button>delete</button>
+            </div>
+          </div> -->
+        </div>
+      </div>
+
+      <div class="footer"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
